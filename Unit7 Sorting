@@ -1,0 +1,5 @@
+print("Hello")
+original = list(map(int, input("Enter numbers separated by spaces:\n").split()))
+sorted_numbers = sorted(original)
+print("Original:", original)
+print("Sorted:  ", sorted_numbers)
