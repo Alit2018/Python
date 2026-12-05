@@ -1,0 +1,12 @@
+numbers = [5, 2, 8, 1]
+sorted_numbers = numbers.sort()
+print(sorted_numbers)
+
+numbers = [5, 2, 8, 1]
+sorted_numbers = sorted(numbers)
+print(numbers)
+print(sorted_numbers)
+
+numbers = [5, 2, 8, 1]
+numbers.sort()
+print(numbers)
